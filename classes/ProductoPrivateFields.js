@@ -1,3 +1,7 @@
+// Este ejemplo utiliza campos privados y se pone como ejemplo de
+// buenas prácticas pero hoy en día las grandes herramientas del 
+// ecosistema JS/Node no los soportan del todo bien (ej: Sequelize, React, Vue, etc.)
+
 // 1 - declaración de clase
 class Producto {
 
