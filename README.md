@@ -2,6 +2,12 @@
 
 El propósito de esta actividad es que los estudiantes trabajen en equipo para comprender cómo crear clases en JavaScript, instanciarlas, y cómo usar Sequelize como ORM para manejar datos en una base de datos, realizando operaciones CRUD (crear, leer, actualizar y eliminar).
 
+## Integrantes
+
+- Hernán Barrales
+- Sebastián Gallegos
+- Carlos Pizarro
+
 ## Instrucciones
 
 ### Parte 1: Creación de la clase Producto
